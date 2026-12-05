@@ -99,15 +99,15 @@ Our work includes research initiatives, experimental implementations, engineerin
 
 Explore our repositories, source code and engineering projects.
 
-[![Explore GitHub](https://img.shields.io/badge/EXPLORE_OUR_WORK-GitHub-8B35FF?style=for-the-badge&logo=github)](https://github.com/Nightshade)
+[![Explore GitHub](https://img.shields.io/badge/EXPLORE_OUR_WORK-GitHub-8B35FF?style=for-the-badge&logo=github)](https://github.com/Nightshade-Labs2026)
 
 ### 📚 Research & Publications
 
-We aim to document and share our research through scientific publications and open research repositories.
+We document and share our research through scientific publications and open research repositories.
 
-[![Zenodo Publications](https://img.shields.io/badge/RESEARCH_PUBLICATIONS-Zenodo-1682FF?style=for-the-badge&logo=zenodo)](https://zenodo.org/)
+[![Zenodo Community](https://img.shields.io/badge/RESEARCH_PUBLICATIONS-Zenodo-1682FF?style=for-the-badge&logo=zenodo)](https://zenodo.org/communities/nightshadelabs)
 
-*Research records and publication links will be added as they become available.*
+*Explore our Zenodo community for published research records and associated materials.*
 
 ---
 
@@ -143,9 +143,9 @@ We value curiosity, meaningful contributions and a willingness to explore challe
 
 ## 🌐 Connect With Us
 
-[![GitHub](https://img.shields.io/badge/GitHub-Nightshade-181717?style=for-the-badge&logo=github)](https://github.com/Nightshade)
+[![GitHub](https://img.shields.io/badge/GitHub-Nightshade--Labs2026-181717?style=for-the-badge&logo=github)](https://github.com/Nightshade-Labs2026)
 
-[![Zenodo](https://img.shields.io/badge/Zenodo-Publications-1682FF?style=for-the-badge&logo=zenodo)](https://zenodo.org/)
+[![Zenodo](https://img.shields.io/badge/Zenodo-Nightshade%20Labs-1682FF?style=for-the-badge&logo=zenodo)](https://zenodo.org/communities/nightshadelabs)
 
 ---
 
